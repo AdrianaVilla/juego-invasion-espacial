@@ -1,6 +1,4 @@
-¡Genial! Aquí tienes el **README.md** en **Markdown** listo para copiar y pegar en tu repositorio:
 
-```markdown
 # Invasión Espacial 👾🚀
 
 Un juego clásico de **Space Invaders** desarrollado en **Python** con la librería **Pygame**.  
